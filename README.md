@@ -10,3 +10,5 @@ Open `index.html`, find `EDIT YOUR SENTENCES HERE` and change the text. Order = 
 
 ## Run it
 Open `index.html` in a browser, or enable GitHub Pages (Settings → Pages → Deploy from branch → `main` / root).
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/O6Z02BDQ1Y)
